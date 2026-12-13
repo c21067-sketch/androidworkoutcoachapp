@@ -1,0 +1,27 @@
+{
+  "name": "workout-coach",
+  "version": "4.0.0",
+  "private": true,
+  "description": "운동 코치 — 철인3종·멀티스포츠 코치 (안드로이드 앱 묶음)",
+  "scripts": {
+    "prepare-web": "node scripts/prepare-web.mjs",
+    "android:add": "npx cap add android && node scripts/patch-android.mjs",
+    "android:icons": "npx @capacitor/assets generate --android --iconBackgroundColor \"#111519\" --iconBackgroundColorDark \"#111519\" --splashBackgroundColor \"#04060c\" --splashBackgroundColorDark \"#04060c\"",
+    "android:sync": "npx cap sync android",
+    "apk": "npm run prepare-web && npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/geolocation": "^7.0.0",
+    "@capacitor/share": "^7.0.0",
+    "@capacitor/status-bar": "^7.0.0",
+    "chart.js": "4.4.1",
+    "leaflet": "1.9.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}

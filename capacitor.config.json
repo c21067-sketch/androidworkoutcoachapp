@@ -1,0 +1,11 @@
+{
+  "appId": "com.workoutcoach.app",
+  "appName": "운동 코치",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#04060c"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": false }
+  }
+}
